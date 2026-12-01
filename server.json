@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.LordMoMA/crimewatch-mcp",
+  "title": "CrimeWatch",
+  "description": "Police-reported location risk scores, city comparisons, and coverage details.",
+  "repository": {
+    "url": "https://github.com/LordMoMA/crimewatch-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.crimewatches.com/developers/",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@crimewatch/mcp-server",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CRIMEWATCH_API_KEY",
+          "description": "Optional CrimeWatch API key for metered tool calls.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
