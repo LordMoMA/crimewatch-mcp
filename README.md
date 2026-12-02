@@ -2,6 +2,16 @@
 
 Connect a local MCP client to CrimeWatch for police-reported location risk, city comparisons, and coverage. The server runs over stdio and forwards tool calls to the hosted CrimeWatch API. Use Node.js 22 or later.
 
+## Install a release
+
+Download the `crimewatch.mcpb` bundle from GitHub Releases and import it in a client that supports MCP bundles. Clients that accept a local stdio command can install the versioned npm tarball from the same release.
+
+```sh
+npm install -g https://github.com/LordMoMA/crimewatch-mcp/releases/download/v0.1.0/crimewatch-mcp-server-0.1.0.tgz
+```
+
+Use `crimewatch-mcp` as the client command. [GitHub releases](https://github.com/LordMoMA/crimewatch-mcp/releases)
+
 ## Run from source
 
 ```sh
