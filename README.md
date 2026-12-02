@@ -1,6 +1,6 @@
 # CrimeWatch MCP
 
-Connect a local MCP client to CrimeWatch for police-reported location risk, city comparisons, and coverage. The server runs over stdio and forwards tool calls to the hosted CrimeWatch API. Use Node.js 22 or later.
+Connect a local MCP client to CrimeWatch for police-reported location risk, city comparisons, and coverage. The server runs over stdio and forwards tool calls to the hosted CrimeWatch API. It supports Node.js 22 or later. Use the latest security patch for your Node.js release line. The development and release toolchain uses Node.js 26 LTS. [Node.js releases](https://nodejs.org/en/about/previous-releases)
 
 ## Install a release
 
