@@ -1,0 +1,36 @@
+name: Security audit
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/security-audit.yml'
+      - 'package*.json'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/security-audit.yml'
+      - 'package*.json'
+  schedule:
+    - cron: '37 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 'lts/*'
+          check-latest: true
+          package-manager-cache: false
+
+      - name: Audit the npm lockfile
+        run: npm audit --package-lock-only --audit-level=low
