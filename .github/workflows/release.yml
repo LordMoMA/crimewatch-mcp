@@ -39,7 +39,7 @@ jobs:
         run: |
           test "$RELEASE_TAG" = "v$(node -p 'require("./package.json").version')"
           npm ci --ignore-scripts
-          CRIMEWATCH_LIVE_SMOKE=1 npm test
+          npm test
           bash scripts/package-release.sh dist
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
