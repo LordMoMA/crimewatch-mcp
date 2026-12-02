@@ -9,7 +9,7 @@ on:
         description: Existing version tag to release
         type: string
         required: true
-        default: v0.1.0
+        default: v0.1.1
 
 permissions:
   contents: read
@@ -80,7 +80,7 @@ jobs:
         run: |
           gh release create "$RELEASE_TAG" dist/crimewatch.mcpb dist/*.tgz \
             --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
-      - name: Publish the installable bundle to the MCP Registry
+      - name: Publish the npm package and bundle listing to the MCP Registry
         working-directory: dist
         run: |
           "$RUNNER_TEMP/mcp-publisher" login github-oidc

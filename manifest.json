@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "crimewatch-mcp",
   "display_name": "CrimeWatch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Police-reported location risk scores, city comparisons, and coverage details.",
   "author": { "name": "CrimeWatch" },
   "repository": { "type": "git", "url": "https://github.com/LordMoMA/crimewatch-mcp.git" },

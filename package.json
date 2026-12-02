@@ -1,6 +1,6 @@
 {
-  "name": "@crimewatch/mcp-server",
-  "version": "0.1.0",
+  "name": "@crimewatches/mcp-server",
+  "version": "0.1.1",
   "description": "A local MCP server for CrimeWatch location risk, city comparisons, and coverage.",
   "mcpName": "io.github.LordMoMA/crimewatch-mcp",
   "license": "MIT",

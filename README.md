@@ -4,13 +4,20 @@ Connect a local MCP client to CrimeWatch for police-reported location risk, city
 
 ## Install a release
 
-Download the `crimewatch.mcpb` bundle from GitHub Releases and import it in a client that supports MCP bundles. Clients that accept a local stdio command can install the versioned npm tarball from the same release.
+Add this entry to a client that supports local MCP servers. [npm package](https://www.npmjs.com/package/@crimewatches/mcp-server)
 
-```sh
-npm install -g https://github.com/LordMoMA/crimewatch-mcp/releases/download/v0.1.0/crimewatch-mcp-server-0.1.0.tgz
+```json
+{
+  "mcpServers": {
+    "crimewatch": {
+      "command": "npx",
+      "args": ["-y", "@crimewatches/mcp-server@0.1.1"]
+    }
+  }
+}
 ```
 
-Use `crimewatch-mcp` as the client command. [GitHub releases](https://github.com/LordMoMA/crimewatch-mcp/releases)
+For clients that support MCP bundles, download and import `crimewatch.mcpb`. The release also provides a versioned npm tarball. [GitHub releases](https://github.com/LordMoMA/crimewatch-mcp/releases)
 
 ## Run from source
 
@@ -30,8 +37,6 @@ Add the following to a client that supports local MCP servers. Use absolute path
   }
 }
 ```
-
-Once the package is published to npm, the same entry can use `"command": "npx"` and `"args": ["-y", "@crimewatch/mcp-server@0.1.0"]`.
 
 The hosted service accepts anonymous sandbox calls subject to rate limits. For a metered account, set `CRIMEWATCH_API_KEY` in the MCP client's secret environment. Free developer keys include 100 REST or MCP calls per month. [Developer dashboard](https://www.crimewatches.com/developers/)
 
@@ -66,4 +71,4 @@ CRIMEWATCH_LIVE_SMOKE=1 npm test
 npm pack --dry-run
 ```
 
-The live test checks all three tools over stdio against the public sandbox. `server.json` provides the MCP Registry listing for the npm release. Its package and manifest versions advance together. [MCP Registry publishing guide](https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/quickstart.mdx)
+The live test checks all three tools over stdio against the public sandbox. Keep the package, bundle manifest, and Registry metadata versions in sync. Publish the npm package before pushing the matching version tag, so the Registry can verify both the npm package and the GitHub bundle. [MCP Registry publishing guide](https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/quickstart.mdx)

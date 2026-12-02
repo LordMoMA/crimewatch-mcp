@@ -8,12 +8,12 @@
     "source": "github"
   },
   "websiteUrl": "https://www.crimewatches.com/developers/",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@crimewatch/mcp-server",
-      "version": "0.1.0",
+      "identifier": "@crimewatches/mcp-server",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },

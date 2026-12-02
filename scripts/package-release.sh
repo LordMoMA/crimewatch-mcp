@@ -20,7 +20,7 @@ npm pack --pack-destination "$output"
 bundle_sha="$(shasum -a 256 "$output/crimewatch.mcpb" | cut -d' ' -f1)"
 bundle_url="https://github.com/LordMoMA/crimewatch-mcp/releases/download/v$version/crimewatch.mcpb"
 jq --arg url "$bundle_url" --arg sha "$bundle_sha" '
-  .packages = [{
+  .packages += [{
     registryType: "mcpb",
     identifier: $url,
     fileSha256: $sha,
