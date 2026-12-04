@@ -48,7 +48,7 @@ The hosted service accepts anonymous sandbox calls subject to rate limits. For a
 | `score_location_risk` | `{"lat":43.6534,"lng":-79.3841,"city_id":"toronto","radius_km":1,"days":30}` |
 | `compare_cities_risk` | `{"city_a":"toronto","city_b":"us-ny-new-york","days":30}` |
 
-Start with coverage and check `confidence_grade`, `granularity`, and `window.data_through` when interpreting a location score. For `h3-city-percentile-v2`, the score ranks the coordinate's H3 cell against other cells in the same city. Seasonal baselines depend on archive coverage and model validation. Use the data for environmental location context. [Methodology and limitations](https://www.crimewatches.com/methodology/)
+Start with coverage and check `confidence_grade`, `granularity`, and `window.data_through` when interpreting a location score. For `h3-harm-smoothed-v3`, the score ranks smoothed, harm-weighted incident totals for the coordinate's H3 cell against other cells in the same city. The `severity_ratio` compares the local mix of offenses with the city average. Seasonal baselines depend on archive coverage and model validation. Use the data for environmental location context. [Methodology and limitations](https://www.crimewatches.com/methodology/)
 
 ## Glama listing
 

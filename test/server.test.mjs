@@ -119,7 +119,9 @@ test('all three tools return live data through stdio', {
 
   const score = await client.callTool({ name: 'score_location_risk', arguments: coordinates });
   const risk = score.structuredContent;
-  assert.equal(risk?.provenance?.score_methodology, 'h3-city-percentile-v2', score.content[0].text);
+  assert.equal(risk?.provenance?.score_methodology, 'h3-harm-smoothed-v3', score.content[0].text);
+  assert.ok(Number.isFinite(risk.severity_ratio));
+  assert.equal(risk.scoring_scope.baseline_scope.harm_weight_version, 'iccs-harm-v1');
   assert.ok(risk.city_cells_compared > 0);
   assert.ok(risk.risk_score_0_100 >= 1 && risk.risk_score_0_100 <= 99);
 
