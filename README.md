@@ -50,6 +50,12 @@ The hosted service accepts anonymous sandbox calls subject to rate limits. For a
 
 Start with coverage and check `confidence_grade`, `granularity`, and `window.data_through` when interpreting a location score. For `h3-city-percentile-v2`, the score ranks the coordinate's H3 cell against other cells in the same city. Seasonal baselines depend on archive coverage and model validation. Use the data for environmental location context. [Methodology and limitations](https://www.crimewatches.com/methodology/)
 
+## Glama listing
+
+[![CrimeWatch MCP score on Glama](https://glama.ai/mcp/servers/LordMoMA/crimewatch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/LordMoMA/crimewatch-mcp)
+
+Browse the tool schemas and quality score on the [CrimeWatch MCP listing](https://glama.ai/mcp/servers/LordMoMA/crimewatch-mcp), or connect to the hosted endpoint below from [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Try the hosted service
 
 This anonymous request returns coverage for Toronto without installing a client or creating a key.
