@@ -70,7 +70,7 @@ jobs:
           set -euo pipefail
           pkg_version="${RELEASE_TAG#v}"
           if ! npm view "@crimewatches/mcp-server@${pkg_version}" version >/dev/null 2>&1; then
-            npm publish dist/*.tgz --provenance --access public
+            npm publish "./dist/crimewatches-mcp-server-${pkg_version}.tgz" --provenance --access public
           fi
           for _ in $(seq 1 12); do
             if [ "$(npm view "@crimewatches/mcp-server@${pkg_version}" version 2>/dev/null || true)" = "$pkg_version" ]; then
