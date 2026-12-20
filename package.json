@@ -1,7 +1,7 @@
 {
   "name": "@crimewatches/mcp-server",
-  "version": "0.1.1",
-  "description": "A local MCP server for CrimeWatch location risk, city comparisons, and coverage.",
+  "version": "0.2.0",
+  "description": "A local MCP server for CrimeWatch location risk, inverse corridor discovery, city comparisons, coverage, and signed Ed25519 risk attestations.",
   "mcpName": "io.github.LordMoMA/crimewatch-mcp",
   "license": "MIT",
   "type": "module",
@@ -19,7 +19,7 @@
     "type": "git",
     "url": "git+https://github.com/LordMoMA/crimewatch-mcp.git"
   },
-  "homepage": "https://www.crimewatches.com/developers/",
+  "homepage": "https://crimewatches.com/developers/",
   "publishConfig": {
     "access": "public"
   },
